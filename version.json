@@ -1,9 +1,9 @@
 {
-  "versionCode": 235,
-  "versionName": "1.18.07",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.07/ketai-1.18.07.apk",
+  "versionCode": 236,
+  "versionName": "1.18.08",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.08/ketai-1.18.08.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通作业改成五步流程：登录 → 读课程（自动进第一门）→ 读作业列表（带未交/已交）→ 提取题目（题干+选项全部列出来）→ 一键作答并暂时保存；提交仍由你自己点。",
+  "notes": "学习通作业页新增「读取全部作业」：逐门课自动进课程、点作业、抓列表并合成一张总表，标出待交/已交；单门课也能单独读。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
