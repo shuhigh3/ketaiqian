@@ -1,9 +1,9 @@
 {
-  "versionCode": 234,
-  "versionName": "1.18.06",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.06/ketai-1.18.06.apk",
+  "versionCode": 235,
+  "versionName": "1.18.07",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.07/ketai-1.18.07.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通作业页支持一键做题：进入作业后扫描题目、自动作答并点「暂时保存」，提交仍由你确认；答案复用现有刷题后端，只填选项不提交。入口在「跟播」页学习通卡片的「作业 · 一键做题」。",
+  "notes": "学习通作业改成五步流程：登录 → 读课程（自动进第一门）→ 读作业列表（带未交/已交）→ 提取题目（题干+选项全部列出来）→ 一键作答并暂时保存；提交仍由你自己点。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
