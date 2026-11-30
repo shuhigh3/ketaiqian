@@ -1,9 +1,9 @@
 {
-  "versionCode": 224,
-  "versionName": "1.27.101",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.27.101/ketai-1.27.101.apk",
+  "versionCode": 225,
+  "versionName": "1.27.102",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.27.102/ketai-1.27.102.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "账号名放宽到 2-24 位中文/字母/数字/下划线；管理页显示「登录 / 活跃 / 最近用的功能」；查寝进页面自动刷一次定位，并支持手填一个「虚拟定位」直接签到",
+  "notes": "查寝会话保活改成每 30 分钟续一次，并且不再要求保存过密码（用短信验证码登录的账号以前保活根本没跑过）；续期失败会在查寝页写明原因并弹通知提醒重新登录",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
