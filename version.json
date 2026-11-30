@@ -1,9 +1,9 @@
 {
-  "versionCode": 229,
-  "versionName": "1.18.01",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.01/ketai-1.18.01.apk",
+  "versionCode": 230,
+  "versionName": "1.18.02",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.02/ketai-1.18.02.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通新增「无感托管」：开始后界面可以关掉，划掉最近任务也继续跟播，进度写在通知栏；跟播页去掉了旧的诊断入口。",
+  "notes": "无感托管修复：通知栏不再每 5 秒重弹、不再显示 status；补上网页点击（切节/播放按钮）与更大的后台渲染窗口；缺悬浮窗权限时通知里直接提示",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
