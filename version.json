@@ -1,9 +1,9 @@
 {
-  "versionCode": 230,
-  "versionName": "1.18.02",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.02/ketai-1.18.02.apk",
+  "versionCode": 231,
+  "versionName": "1.18.03",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.03/ketai-1.18.03.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "无感托管修复：通知栏不再每 5 秒重弹、不再显示 status；补上网页点击（切节/播放按钮）与更大的后台渲染窗口；缺悬浮窗权限时通知里直接提示",
+  "notes": "保活与「跑完自动下一门」搬到跟播主页；网页版里切节/托管按钮在读到课程进度前不可点；无感托管补上切节失败自动进下一门",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
