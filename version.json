@@ -1,9 +1,9 @@
 {
-  "versionCode": 232,
-  "versionName": "1.18.04",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.04/ketai-1.18.04.apk",
+  "versionCode": 233,
+  "versionName": "1.18.05",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.05/ketai-1.18.05.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "网页版按钮解锁条件放宽：只要进入某门课程（读得到课程名）就可用切节与托管，不必等任务点数字解析出来",
+  "notes": "无感托管加可见反馈：跟播页显示「运行中 + 最近读到的进度」，点托管后提示是否已给通知权限，任务真跑起来不再无感",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
