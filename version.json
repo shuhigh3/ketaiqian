@@ -1,9 +1,9 @@
 {
-  "versionCode": 225,
-  "versionName": "1.27.102",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.27.102/ketai-1.27.102.apk",
+  "versionCode": 226,
+  "versionName": "1.27.103",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.27.103/ketai-1.27.103.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "查寝会话保活改成每 30 分钟续一次，并且不再要求保存过密码（用短信验证码登录的账号以前保活根本没跑过）；续期失败会在查寝页写明原因并弹通知提醒重新登录",
+  "notes": "更新弹窗改成深色卡片版式：大号百分比与已下载/总大小、安装包与下载线路两行信息，「检查更新 / 下载并安装 / 立即安装」合成一颗主按钮；下载中可点「后台下载」继续，进度同时写在通知栏。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
