@@ -1,9 +1,9 @@
 {
-  "versionCode": 233,
-  "versionName": "1.18.05",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.05/ketai-1.18.05.apk",
+  "versionCode": 234,
+  "versionName": "1.18.06",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.06/ketai-1.18.06.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "无感托管加可见反馈：跟播页显示「运行中 + 最近读到的进度」，点托管后提示是否已给通知权限，任务真跑起来不再无感",
+  "notes": "学习通作业页支持一键做题：进入作业后扫描题目、自动作答并点「暂时保存」，提交仍由你确认；答案复用现有刷题后端，只填选项不提交。入口在「跟播」页学习通卡片的「作业 · 一键做题」。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
