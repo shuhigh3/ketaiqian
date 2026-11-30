@@ -1,9 +1,9 @@
 {
-  "versionCode": 237,
-  "versionName": "1.18.09",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.09/ketai-1.18.09.apk",
+  "versionCode": 238,
+  "versionName": "1.18.10",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.10/ketai-1.18.10.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通作业改成直连读取：隐藏页面带 cookie 打开 courselistdata 与 mooc2/work/list，一次把课程与全部作业读成列表（与作业云同路子），读不到才回退逐门点进去。",
+  "notes": "学习通作业改成登录后自动读取：登录成功落地即自动拉起课程与全部作业列表，不用再点按钮；读取改成正则抠 courseid/clazzid/cpi，并对 JSON、DOM、整页文本三层兜底。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
