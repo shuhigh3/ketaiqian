@@ -1,9 +1,9 @@
 {
-  "versionCode": 231,
-  "versionName": "1.18.03",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.03/ketai-1.18.03.apk",
+  "versionCode": 232,
+  "versionName": "1.18.04",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.04/ketai-1.18.04.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "保活与「跑完自动下一门」搬到跟播主页；网页版里切节/托管按钮在读到课程进度前不可点；无感托管补上切节失败自动进下一门",
+  "notes": "网页版按钮解锁条件放宽：只要进入某门课程（读得到课程名）就可用切节与托管，不必等任务点数字解析出来",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
