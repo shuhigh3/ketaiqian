@@ -1,9 +1,9 @@
 {
-  "versionCode": 228,
-  "versionName": "1.18.00",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.00/ketai-1.18.00.apk",
+  "versionCode": 229,
+  "versionName": "1.18.01",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.01/ketai-1.18.01.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通网页版新增「课程进度」卡：进课程页自动读「已完成任务点 n/m」并记在本机，多门课的任务点与目录完成度一眼可见；新增「跑完自动下一门」——一门课任务点做完后自动回到课程列表、点进第一门没做完的课继续跟播。版本号改从 1.18.00 起排。",
+  "notes": "学习通新增「无感托管」：开始后界面可以关掉，划掉最近任务也继续跟播，进度写在通知栏；跟播页去掉了旧的诊断入口。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
