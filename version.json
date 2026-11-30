@@ -1,9 +1,9 @@
 {
-  "versionCode": 227,
-  "versionName": "1.27.104",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.27.104/ketai-1.27.104.apk",
+  "versionCode": 228,
+  "versionName": "1.18.00",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.00/ketai-1.18.00.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "更新弹窗缩到 86% 宽并改回软件本体的浅色蓝调（白卡片、品牌蓝进度与按钮、字号整体收小）；看屏解题遇到上游「繁忙/429」会自动补问一次，不再直接把报错丢给你；服务端在通道挤满时立刻切备用通道，不再原地重试浪费时间。",
+  "notes": "学习通网页版新增「课程进度」卡：进课程页自动读「已完成任务点 n/m」并记在本机，多门课的任务点与目录完成度一眼可见；新增「跑完自动下一门」——一门课任务点做完后自动回到课程列表、点进第一门没做完的课继续跟播。版本号改从 1.18.00 起排。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
