@@ -1,9 +1,9 @@
 {
-  "versionCode": 240,
-  "versionName": "1.18.12",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.12/ketai-1.18.12.apk",
+  "versionCode": 241,
+  "versionName": "1.18.13",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.13/ketai-1.18.13.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "新增「导出诊断」：把课程页与每门课作业页的原始 HTML 存到手机「下载」，只有课程与作业列表、不含密码，发给我就能离线对齐选择器。",
+  "notes": "学习通作业改成原生外壳：原生登录页 + 待交/已交/已结束三个分类 + 卡片列表；网页内核收进 1dp 隐藏窗口，刷题入口移到「刷题」页的「学习通作业」分类。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
