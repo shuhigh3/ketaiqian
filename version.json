@@ -1,9 +1,9 @@
 {
-  "versionCode": 238,
-  "versionName": "1.18.10",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.10/ketai-1.18.10.apk",
+  "versionCode": 239,
+  "versionName": "1.18.11",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.11/ketai-1.18.11.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通作业改成登录后自动读取：登录成功落地即自动拉起课程与全部作业列表，不用再点按钮；读取改成正则抠 courseid/clazzid/cpi，并对 JSON、DOM、整页文本三层兜底。",
+  "notes": "学习通作业读取换成作业云那套实测选择器：课程读 div.course 的 courseId/clazzId/curPersonId（读不到就把 #frame_content 这个跨子域 iframe 单独加载再扫）；作业读 li onclick goTask 及其 data 链接，状态按已提交/待批阅/已过期区分。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
