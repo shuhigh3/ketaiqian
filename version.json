@@ -1,9 +1,9 @@
 {
-  "versionCode": 245,
-  "versionName": "1.18.17",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.17/ketai-1.18.17.apk",
+  "versionCode": 246,
+  "versionName": "1.18.18",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.18/ketai-1.18.18.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "代跑页换成课态签配色（品牌蓝、14 圆角、更松间距，只保留「跑步」「我的」）；更新弹窗打开即自动查版本并直接开始下载，查清单改成多源并行、下载优先国内镜像并带速度看门狗。",
+  "notes": "代跑页右上角新增「退出」按钮（只关掉跑步工具，不动课态签）；字号放大一档、行距与页面留白放宽。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
