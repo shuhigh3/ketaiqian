@@ -1,9 +1,9 @@
 {
-  "versionCode": 242,
-  "versionName": "1.18.14",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.14/ketai-1.18.14.apk",
+  "versionCode": 243,
+  "versionName": "1.18.15",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.15/ketai-1.18.15.apk",
   "minVersionCode": 116,
-  "apkSizeMB": 64.0,
-  "notes": "刷题页登录卡不再提前消失（只有真的看到用户名才算登录）；底栏「看屏解题」改名「解题」；跟播页加使用引导栏，学习通与知到分成两块，删掉手机版标签与防挂机开关；作业页导出的诊断文件改存 /sdcard/ketai_work/，电脑上能直接看到。",
+  "apkSizeMB": 64.1,
+  "notes": "学习通自动登录失败会自动打开网页版登录页让你手动登录一次（验证码/短信都能过），回来点「刷新」就读列表；跟播页去掉多余的「作业」按钮，作业统一从「解题」页进。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
