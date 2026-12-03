@@ -1,9 +1,9 @@
 {
-  "versionCode": 243,
-  "versionName": "1.18.15",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.15/ketai-1.18.15.apk",
+  "versionCode": 244,
+  "versionName": "1.18.16",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.16/ketai-1.18.16.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "学习通自动登录失败会自动打开网页版登录页让你手动登录一次（验证码/短信都能过），回来点「刷新」就读列表；跟播页去掉多余的「作业」按钮，作业统一从「解题」页进。",
+  "notes": "代跑模块重置：标签页精简成「跑步」「我的」两页，其余页面不可达；由 CI 从上游源码重编 .so，以后上游更新只需改工作流里的 upstream_ref。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
