@@ -1,9 +1,9 @@
 {
-  "versionCode": 249,
-  "versionName": "1.18.21",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.21/ketai-1.18.21.apk",
+  "versionCode": 250,
+  "versionName": "1.18.22",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.22/ketai-1.18.22.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "代跑页把「高级生成参数」也收进来了：开始时间可选随机/指定、日期可选今天到 3 天前、可填时分，保存后重开工具仍生效。",
+  "notes": "代跑工具里的「跑步」页收成最简：只留「本次方案」与「开始跑步 / 换一版」，距离、配速、开始时间、算法、锚点全在课态签「跑步记录」页设。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
