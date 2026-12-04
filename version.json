@@ -1,9 +1,9 @@
 {
-  "versionCode": 252,
-  "versionName": "1.18.24",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.24/ketai-1.18.24.apk",
+  "versionCode": 253,
+  "versionName": "1.18.25",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.25/ketai-1.18.25.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "学习通作业页新增「诊断包」：一键把课程/作业/答题/考试四个页面的原始结构存成 zip，但不提交、不改数据；顺带修复作业页按钮排布。",
+  "notes": "修学习通登录：弹窗里填账号密码改或原生 setter（受控输入框才能真填进去），并在状态栏回显登录页诊断信息。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
