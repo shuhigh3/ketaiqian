@@ -1,9 +1,9 @@
 {
-  "versionCode": 253,
-  "versionName": "1.18.25",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.25/ketai-1.18.25.apk",
+  "versionCode": 254,
+  "versionName": "1.18.26",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.26/ketai-1.18.26.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "修学习通登录：弹窗里填账号密码改或原生 setter（受控输入框才能真填进去），并在状态栏回显登录页诊断信息。",
+  "notes": "登录失败时弹窗回显登录页真实状态（是否已登录、报错原文、是否需验证码），并一键复制；登录判定加入 _uid cookie。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
