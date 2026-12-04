@@ -1,9 +1,9 @@
 {
-  "versionCode": 247,
-  "versionName": "1.18.19",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.19/ketai-1.18.19.apk",
+  "versionCode": 248,
+  "versionName": "1.18.20",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.20/ketai-1.18.20.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "代跑页新增「跑到哪、跑多快」参数卡（距离/配速/算法/学校锚点，保存在工具配置里）；学习通作业的登录验证改成在作业页内弹窗完成，不再跳网页版。",
+  "notes": "修复更新下到旧包：国内镜像现在带版本号，且下完会先自检再决定是否换源；/dl 不带版本时按站点最新版取包。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
