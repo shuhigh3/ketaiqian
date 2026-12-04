@@ -1,9 +1,9 @@
 {
-  "versionCode": 251,
-  "versionName": "1.18.23",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.23/ketai-1.18.23.apk",
+  "versionCode": 252,
+  "versionName": "1.18.24",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.24/ketai-1.18.24.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "跑步记录收成一个界面：参数、跑步数据、路线、预设都在同一张卡里，「开始跑步」固定在底部；选中态胶囊改成品牌蓝。",
+  "notes": "学习通作业页新增「诊断包」：一键把课程/作业/答题/考试四个页面的原始结构存成 zip，但不提交、不改数据；顺带修复作业页按钮排布。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
