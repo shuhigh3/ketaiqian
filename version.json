@@ -1,9 +1,9 @@
 {
-  "versionCode": 280,
-  "versionName": "1.18.52",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.52/ketai-1.18.52.apk",
+  "versionCode": 281,
+  "versionName": "1.18.53",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.53/ketai-1.18.53.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通作业页重做：进页面先用上次列表秒开（不再每次重读）；按课程分组、点课程名收起/展开；点任意作业（含历史）都能打开；底部按钮重做，「一键作答」不再换行。",
+  "notes": "学习通作业页提速与易用性：作业列表改成在页面里并发拉取（10 门课从 60–120 秒降到数秒）；课程按颜色和描边区分，课程名可收起/展开；点任意作业直接在应用内打开对应页面（返回键回列表）；href 带 answerId 的一律归到「已交」，不再混进待交。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
