@@ -1,9 +1,9 @@
 {
-  "versionCode": 248,
-  "versionName": "1.18.20",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.20/ketai-1.18.20.apk",
+  "versionCode": 249,
+  "versionName": "1.18.21",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.21/ketai-1.18.21.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "修复更新下到旧包：国内镜像现在带版本号，且下完会先自检再决定是否换源；/dl 不带版本时按站点最新版取包。",
+  "notes": "代跑页把「高级生成参数」也收进来了：开始时间可选随机/指定、日期可选今天到 3 天前、可填时分，保存后重开工具仍生效。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
