@@ -1,9 +1,9 @@
 {
-  "versionCode": 246,
-  "versionName": "1.18.18",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.18/ketai-1.18.18.apk",
+  "versionCode": 247,
+  "versionName": "1.18.19",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.19/ketai-1.18.19.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.1,
-  "notes": "代跑页右上角新增「退出」按钮（只关掉跑步工具，不动课态签）；字号放大一档、行距与页面留白放宽。",
+  "notes": "代跑页新增「跑到哪、跑多快」参数卡（距离/配速/算法/学校锚点，保存在工具配置里）；学习通作业的登录验证改成在作业页内弹窗完成，不再跳网页版。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
