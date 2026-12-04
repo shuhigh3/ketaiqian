@@ -1,9 +1,9 @@
 {
-  "versionCode": 278,
-  "versionName": "1.18.50",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.50/ketai-1.18.50.apk",
+  "versionCode": 280,
+  "versionName": "1.18.52",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.52/ketai-1.18.52.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "学习通作业页：修好登录（账号密码真的填进去了）、课程读取（页面没加载完会自动重试）、作业列表（只收作业，签到/通知/活动不再混进来；已提交的会被识别出来，不会误开）；新增「诊断包」按钮，遇到读不到可以一键导出页面给我",
+  "notes": "学习通作业页重做：进页面先用上次列表秒开（不再每次重读）；按课程分组、点课程名收起/展开；点任意作业（含历史）都能打开；底部按钮重做，「一键作答」不再换行。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
