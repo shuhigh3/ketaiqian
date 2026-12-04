@@ -1,9 +1,9 @@
 {
-  "versionCode": 254,
-  "versionName": "1.18.26",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.26/ketai-1.18.26.apk",
+  "versionCode": 278,
+  "versionName": "1.18.50",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.50/ketai-1.18.50.apk",
   "minVersionCode": 116,
-  "apkSizeMB": 64.1,
-  "notes": "登录失败时弹窗回显登录页真实状态（是否已登录、报错原文、是否需验证码），并一键复制；登录判定加入 _uid cookie。",
+  "apkSizeMB": 64.0,
+  "notes": "学习通作业页：修好登录（账号密码真的填进去了）、课程读取（页面没加载完会自动重试）、作业列表（只收作业，签到/通知/活动不再混进来；已提交的会被识别出来，不会误开）；新增「诊断包」按钮，遇到读不到可以一键导出页面给我",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
