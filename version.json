@@ -1,9 +1,9 @@
 {
-  "versionCode": 283,
-  "versionName": "1.18.55",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.55/ketai-1.18.55.apk",
+  "versionCode": 284,
+  "versionName": "1.18.56",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.56/ketai-1.18.56.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "新增「二维码签到」：从相册截图或链接里本地解出签到码，自动识别今日校园/学习通并列出任务标识与一次性串。",
+  "notes": "底部导航第一格改为「签到」（二维码图标），点击直达二维码签到页；菜单入口保留。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
