@@ -1,9 +1,9 @@
 {
-  "versionCode": 285,
-  "versionName": "1.18.57",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.57/ketai-1.18.57.apk",
+  "versionCode": 286,
+  "versionName": "1.18.58",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.58/ketai-1.18.58.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "签到页文案精简：只留操作与必要提示。",
+  "notes": "二维码签到支持直接提交：解出 signInstanceWid 后可按今日校园 submitSign 提交（照片/定位沿用查寝配置）。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
