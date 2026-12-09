@@ -1,9 +1,9 @@
 {
-  "versionCode": 286,
-  "versionName": "1.18.58",
-  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.58/ketai-1.18.58.apk",
+  "versionCode": 287,
+  "versionName": "1.18.59",
+  "apkUrl": "https://github.com/shuhigh3/ketaiqian/releases/download/v1.18.59/ketai-1.18.59.apk",
   "minVersionCode": 116,
   "apkSizeMB": 64.0,
-  "notes": "二维码签到支持直接提交：解出 signInstanceWid 后可按今日校园 submitSign 提交（照片/定位沿用查寝配置）。",
+  "notes": "新增「请假条」：填姓名/学号/学院/专业/班级/电话，事假或病假、起止日期自动算天数、事由与去向，本机生成 A4 请假条图片，可保存多条、导出到相册；支持版式切换与模板 JSON 导入/导出；页面固定印声明「本人申请、需学校审批、不含任何已审批标记」。",
   "apkMirror": "https://quiz.ketaiqian.top/dl"
 }
